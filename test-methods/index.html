@@ -51,7 +51,7 @@ input::placeholder{color:#8998ab}
 <section id="desk" hidden><div id="strip">标准资源库　·　已解锁<button id="lock">退出并锁定</button></div></section>
 <script>
 'use strict'
-const conf={"salt":"+JymrKzIvr28nhw4koqACQ==","iv":"VxKuiFB9/1q8ShMw","nonce":"I0EQNMI8+ylHXQmJ","wrapped":"JU2DGsnvigRjFj47jqz8b7iFYpTjw/P59YOxEgEWrFUBAAMch+eCbRVOd+3ezkDH","files":[["7928de9284fddce0.bin",9437184],["14fcf9b78d3132b4.bin",9437184],["e09962d2487788ef.bin",9437184],["b4b9a5a224f0babb.bin",9437184],["dd9c68d3bd5df767.bin",9437184],["80e98ed7c61298c5.bin",9437184],["53b048059a0a122b.bin",9437184],["ad45bd548858fce5.bin",4624988]]}
+const conf={"salt":"J4sd5yJ8NJXtHgl329NxGg==","iv":"xSVOWssj1GLDISqd","nonce":"x9MQeOvDXwMeF6VI","wrapped":"+vYsWcRuTksu+zSlkiKVs/2Jmy+E6qLXlc4yjHQJ863van7DeA2wOOhB35XdN7Rr","files":[["4c6791f44bf3a187.bin",9437184],["e16b804b7de81f5b.bin",9437184],["e092bc442cf484d3.bin",9437184],["285e153adc1be8e5.bin",9437184],["32ec3ab3586832de.bin",9437184],["19561ddbba3a8ba0.bin",9437184],["09148ca16ce5e9a3.bin",9437184],["abfec4e36b171363.bin",9437184],["a5ca446417ae66b2.bin",6785141]]}
 const get=id=>document.getElementById(id),field=get('key'),show=get('eye'),msg=get('msg'),openBtn=get('open'),desk=get('desk'),gate=get('gate')
 const bytes=value=>Uint8Array.from(atob(value),c=>c.charCodeAt(0)), additionalData=new TextEncoder().encode('PTM-v1')
 const aes=(key,iv,data)=>crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(iv),additionalData},key,data)
@@ -116,7 +116,7 @@ get('access').onsubmit=async e=>{
   frame.title='测试方法阅读平台'
   frame.setAttribute('sandbox','allow-scripts allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox')
   frame.onload=()=>{if(!signal.aborted){gate.hidden=true;desk.hidden=false;statusText('')}}
-  frame.src=liveURL;desk.appendChild(frame)
+  frame.src=liveURL+(new URLSearchParams(location.search).get('company')==='reckitt'?'#reckitt':'');desk.appendChild(frame)
  }catch(err){
   if(signal.aborted)return
   controller.abort();active=null;clearField()
