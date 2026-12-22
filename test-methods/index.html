@@ -51,7 +51,7 @@ input::placeholder{color:#8998ab}
 <section id="desk" hidden><div id="strip">标准资源库　·　已解锁<button id="lock">退出并锁定</button></div></section>
 <script>
 'use strict'
-const conf={"salt":"J4sd5yJ8NJXtHgl329NxGg==","iv":"xSVOWssj1GLDISqd","nonce":"x9MQeOvDXwMeF6VI","wrapped":"+vYsWcRuTksu+zSlkiKVs/2Jmy+E6qLXlc4yjHQJ863van7DeA2wOOhB35XdN7Rr","files":[["4c6791f44bf3a187.bin",9437184],["e16b804b7de81f5b.bin",9437184],["e092bc442cf484d3.bin",9437184],["285e153adc1be8e5.bin",9437184],["32ec3ab3586832de.bin",9437184],["19561ddbba3a8ba0.bin",9437184],["09148ca16ce5e9a3.bin",9437184],["abfec4e36b171363.bin",9437184],["a5ca446417ae66b2.bin",6785141]]}
+const conf={"salt":"tmA10YPMBCUbYTPAuWMT4g==","iv":"vws9TgiWR8784AQP","nonce":"57ZBV+w9Zu51GLql","wrapped":"VsAvqlvUPQASQmLBh3sidaEwFp8+eqfs9PEAz/sxeNEKFGlsP+qmt5l/vu+0GMnY","files":[["bf26d321d1488c81.bin",9437184],["3c08e41e07bc9904.bin",9437184],["0f629e168af1f77c.bin",9437184],["ac75caed216c082b.bin",9437184],["d1792bdbe469ada6.bin",9437184],["a92c761074774f7d.bin",9437184],["0fdf88459dc36275.bin",9437184],["faad44b25728b13f.bin",9437184],["7ac572b2c024b6e0.bin",6791150]]}
 const get=id=>document.getElementById(id),field=get('key'),show=get('eye'),msg=get('msg'),openBtn=get('open'),desk=get('desk'),gate=get('gate')
 const bytes=value=>Uint8Array.from(atob(value),c=>c.charCodeAt(0)), additionalData=new TextEncoder().encode('PTM-v1')
 const aes=(key,iv,data)=>crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(iv),additionalData},key,data)
@@ -116,7 +116,7 @@ get('access').onsubmit=async e=>{
   frame.title='测试方法阅读平台'
   frame.setAttribute('sandbox','allow-scripts allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox')
   frame.onload=()=>{if(!signal.aborted){gate.hidden=true;desk.hidden=false;statusText('')}}
-  frame.src=liveURL+(new URLSearchParams(location.search).get('company')==='reckitt'?'#reckitt':'');desk.appendChild(frame)
+  frame.src=liveURL+(new URLSearchParams(location.search).has('compare')?'#compare':new URLSearchParams(location.search).get('company')==='reckitt'?'#reckitt':'');desk.appendChild(frame)
  }catch(err){
   if(signal.aborted)return
   controller.abort();active=null;clearField()
