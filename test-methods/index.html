@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src 'self' data: blob:;frame-src blob:;img-src blob: data:;form-action 'none';base-uri 'none'">
+<title>测试方法 · 标准资源库</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:#132942;background:#f3f6fa}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #85bcff;outline-offset:3px}[hidden]{display:none!important}
+#gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:30px 20px}
+.panel{display:grid;grid-template-columns:43% 57%;width:min(908px,100%);border-radius:22px;background:white;overflow:hidden;box-shadow:0 22px 75px #19396b15,0 0 0 1px #dfe7f2}
+.art{display:flex;flex-direction:column;justify-content:space-between;color:white;background:linear-gradient(148deg,#163574,#114ea8 70%,#1763be);padding:36px 32px;position:relative;isolation:isolate}
+.art:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px);background-size:28px 28px;z-index:-1;mask-image:linear-gradient(transparent,#000 35%,#000 70%,transparent)}
+.brand{display:flex;align-items:center;font-weight:bold;font-size:20px;gap:11px;letter-spacing:.06em}
+.art>svg{width:100%;margin:36px 0}.caption{font:500 11px/1.4 monospace;letter-spacing:.15em;color:#c5defb;display:flex;align-items:center;gap:12px}.caption:before{content:"";height:1px;width:24px;background:#96c6ff}
+form{margin:auto 0;padding:48px clamp(30px,5vw,60px);min-width:0}
+h1{font-size:31px;letter-spacing:.04em;margin:15px 0 8px}p{margin:0;color:#5a708b;line-height:1.75;font-size:15px}label{display:block;font-size:14px;font-weight:600;margin:28px 0 10px}
+.badge{display:inline-flex;gap:7px;align-items:center;color:#215ba5;font-size:13px;font-weight:600}
+.field{position:relative}
+input{font-size:16px;border-radius:9px;border:1px solid #b9c9dd;padding:0 52px 0 15px;height:50px;width:100%;color:#102748;background:white}
+input::placeholder{color:#8998ab}
+#eye{position:absolute;right:7px;top:7px;padding:6px;border:none;background:transparent;color:#536d8a;font-size:14px;min-height:36px}
+#open{border:0;border-radius:9px;height:50px;background:#2059b6;color:white;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:18px}
+#open:hover{background:#174a9c}#open:disabled{cursor:wait;background:#4877b8}
+#msg{font-size:14px;color:#3266a8;margin-top:12px;min-height:24px}#msg.err{color:#a32928}
+.note{font-size:13px;border-top:1px solid #e1e8f0;padding-top:17px;margin-top:6px}
+#desk{height:100vh;height:100dvh;display:flex;flex-direction:column}#strip{background:#12325d;color:#e5efff;display:flex;align-items:center;justify-content:space-between;padding:5px 16px;font-size:13px}#lock{padding:4px 12px;border:1px solid #ffffff57;border-radius:6px;background:#ffffff0e;color:white}#lock:hover{background:#ffffff27}iframe{width:100%;flex:1;border:0;background:#f4f7fb}
+@media(max-width:700px){.panel{display:block;max-width:465px}.art{padding:21px 25px}.art>svg,.caption{display:none}form{padding:30px 25px}.brand{font-size:18px}h1{font-size:27px}#gate{padding:16px}.note{font-size:12px}}
+</style></head>
+<body>
+<main id="gate"><div class="panel">
+<div class="art"><div class="brand"><svg width="28" height="30" viewBox="0 0 28 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 2H7C4 2 3 4 3 6v18a4 4 0 0 1 4-4h17zM3 24q0 4 4 4h17M22 20v8M9 2v18M14 8h6M14 12h4"/></svg>标准资源库</div>
+<svg aria-hidden="true" viewBox="0 0 320 255" stroke="#c7e4ff" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<g opacity=".6" stroke-width=".85"><path d="M5 222H315M10 109H92M84 21H220M18 212V120M14 125l4-5 4 5M14 207l4 5 4-5M229 81h80M304 91v121M300 96l4-5 4 5M300 207l4 5 4-5"/><path stroke-dasharray="5 5" d="M69 88V237M155 8V237M254 65V237M219 140h70M13 170H112"/></g>
+<g fill="#b7dbff" fill-opacity=".085" stroke="#e1f2ff"><path d="M126 100Q113 103 113 121V212Q113 222 123 222H187Q197 222 197 212V121Q197 103 184 100L175 96V88H135V96Z"/><rect x="131" y="65" width="48" height="23" rx="3"/><path d="M147 65V43H163V65M138 43V26H199L211 32V40L195 36H173V43Z"/><path d="M31 140H107V211Q107 222 96 222H42Q31 222 31 211Z"/><rect x="30" y="109" width="78" height="31" rx="4"/><path d="M211 81H297L281 191H227Z"/><rect x="228" y="191" width="52" height="31" rx="3"/></g>
+<g stroke-width="1"><path d="M113 126H197M113 196H197M31 152H107M31 206H107M212 89H296M229 202H279M137 72V82M143 72V82M149 72V82M155 72V82M161 72V82M167 72V82M173 72V82"/><path d="M49 166H89M49 174H80M130 149H177M130 158H167M235 125H273M235 133H267"/><circle cx="155" cy="177" r="7"/><path d="M33 239h72M113 239H197M230 239H279M33 235v8M105 235v8M113 235v8M197 235v8M230 235v8M279 235v8"/></g>
+</svg>
+<div class="caption">PACKAGING TEST METHODS</div></div>
+<form id="access" autocomplete="off">
+<div class="badge"><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="8" width="12" height="9" rx="2"/><path d="M4 8V5a4 4 0 1 1 8 0v3M8 11v3"/></svg>加密访问</div>
+<h1>测试方法</h1><p>请输入管理员提供的访问密码。</p>
+<label for="key">访问密码</label>
+<div class="field"><input id="key" type="password" required autocomplete="off" autocorrect="off" spellcheck="false" maxlength="100" placeholder="输入或粘贴密码" aria-describedby="msg"><button type="button" id="eye">显示</button></div>
+<button id="open" type="submit">解锁资源库 <span aria-hidden="true">→</span></button>
+<p id="msg" role="status" aria-live="polite"></p>
+<p class="note">资料仅在当前浏览器中解密。使用公用电脑时，请在离开前点击「退出并锁定」。</p>
+</form></div></main>
+<section id="desk" hidden><div id="strip">标准资源库　·　已解锁<button id="lock">退出并锁定</button></div></section>
+<script>
+'use strict'
+const conf={"salt":"+JymrKzIvr28nhw4koqACQ==","iv":"VxKuiFB9/1q8ShMw","nonce":"I0EQNMI8+ylHXQmJ","wrapped":"JU2DGsnvigRjFj47jqz8b7iFYpTjw/P59YOxEgEWrFUBAAMch+eCbRVOd+3ezkDH","files":[["7928de9284fddce0.bin",9437184],["14fcf9b78d3132b4.bin",9437184],["e09962d2487788ef.bin",9437184],["b4b9a5a224f0babb.bin",9437184],["dd9c68d3bd5df767.bin",9437184],["80e98ed7c61298c5.bin",9437184],["53b048059a0a122b.bin",9437184],["ad45bd548858fce5.bin",4624988]]}
+const get=id=>document.getElementById(id),field=get('key'),show=get('eye'),msg=get('msg'),openBtn=get('open'),desk=get('desk'),gate=get('gate')
+const bytes=value=>Uint8Array.from(atob(value),c=>c.charCodeAt(0)), additionalData=new TextEncoder().encode('PTM-v1')
+const aes=(key,iv,data)=>crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(iv),additionalData},key,data)
+function statusText(t,err=false){msg.textContent=t;msg.className=err?'err':''}
+function clearField(){field.type='password';field.value='';show.textContent='显示'}
+show.onclick=()=>{field.type=field.type==='password'?'text':'password';show.textContent=field.type==='password'?'显示':'隐藏';field.focus()}
+let liveURL=null,active=null
+function lock(){
+ active?.abort();active=null;desk.hidden=true;desk.querySelector('iframe')?.remove()
+ if(liveURL)URL.revokeObjectURL(liveURL)
+ liveURL=null;clearField();gate.hidden=false;statusText('');openBtn.disabled=field.disabled=show.disabled=false
+}
+get('lock').onclick=lock
+window.addEventListener('pagehide',lock)
+window.addEventListener('pageshow',e=>{if(e.persisted)lock()})
+async function unlock(code){
+ const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey'])
+ const unlockKey=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes(conf.salt),iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt'])
+ const raw=await aes(unlockKey,conf.iv,bytes(conf.wrapped))
+ const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt'])
+ new Uint8Array(raw).fill(0)
+ return key
+}
+async function readData(signal){
+ const total=conf.files.reduce((n,x)=>n+x[1],0),buf=new Uint8Array(total)
+ let next=0,done=0
+ async function worker(){
+  while(next<conf.files.length){
+   let i=next++,[name,size]=conf.files[i],offset=conf.files.slice(0,i).reduce((n,x)=>n+x[1],0)
+   const res=await fetch(name,{signal,credentials:'omit',referrerPolicy:'no-referrer'})
+   if(!res.ok)throw Error('load')
+   const data=await res.arrayBuffer()
+   if(data.byteLength!==size)throw Error('size')
+   buf.set(new Uint8Array(data),offset)
+   done+=size;statusText('正在读取加密资料　'+Math.round(done/total*100)+'%')
+  }
+ }
+ await Promise.all([worker(),worker(),worker()])
+ return buf
+}
+get('access').onsubmit=async e=>{
+ e.preventDefault()
+ if(active)return
+ if(!window.isSecureContext||!crypto.subtle||typeof DecompressionStream==='undefined'){statusText('请使用新版 Edge 或 Chrome 通过 HTTPS 打开。',true);return}
+ const controller=new AbortController(),signal=controller.signal
+ active=controller;field.disabled=show.disabled=openBtn.disabled=true
+ let verified=false
+ try{
+  statusText('正在验证密码…')
+  const key=await unlock(field.value.toUpperCase().replace(/[\s-]/g,''))
+  if(signal.aborted)return
+  verified=true;clearField()
+  statusText('正在读取加密资料…')
+  const payload=await readData(signal)
+  statusText('正在解密并打开资源库…')
+  const zipped=await aes(key,conf.nonce,payload)
+  const reader=new Blob([zipped]).stream().pipeThrough(new DecompressionStream('gzip'))
+  const raw=await new Response(reader).blob()
+  if(signal.aborted)return
+  liveURL=URL.createObjectURL(new Blob([raw],{type:'text/html;charset=utf-8'}))
+  const frame=document.createElement('iframe')
+  frame.title='测试方法阅读平台'
+  frame.setAttribute('sandbox','allow-scripts allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox')
+  frame.onload=()=>{if(!signal.aborted){gate.hidden=true;desk.hidden=false;statusText('')}}
+  frame.src=liveURL;desk.appendChild(frame)
+ }catch(err){
+  if(signal.aborted)return
+  controller.abort();active=null;clearField()
+  field.disabled=show.disabled=openBtn.disabled=false
+  statusText(verified?'资料加载失败，请检查网络后重试。':'访问密码错误，请核对后重试。',true)
+  field.focus()
+ }
+}
+</script></body></html>
