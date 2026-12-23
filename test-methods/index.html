@@ -79,7 +79,7 @@ THE SOFTWARE.
 
 </script><script>
 'use strict'
-const conf={"salt":"5DtxYdVV85NExtjPdTavBA==","iv":"SxGQLXF1+akUW/xa","wrapped":"sCP49a6XfOuwwKEpwxeUPhpbGpY1gteKCgBhzIlxENqO9cBl2viC8bpPL4f4Yk9t","start":["b3c9fa5638b4dea0863c0544.bin",505055,1]}
+const conf={"salt":"5DtxYdVV85NExtjPdTavBA==","iv":"SxGQLXF1+akUW/xa","wrapped":"sCP49a6XfOuwwKEpwxeUPhpbGpY1gteKCgBhzIlxENqO9cBl2viC8bpPL4f4Yk9t","start":["163b7f8cf8b002eedf375181.bin",504955,1]}
 const get=id=>document.getElementById(id),field=get('key'),show=get('eye'),msg=get('msg'),openBtn=get('open'),desk=get('desk'),gate=get('gate')
 const bytes=value=>Uint8Array.from(atob(value),c=>c.charCodeAt(0)), additionalData=new TextEncoder().encode('PTM-v1')
 const aes=(key,iv,data)=>crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(iv),additionalData},key,data)
